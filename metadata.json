@@ -1,0 +1,5 @@
+{
+  "name": "School Insight AI",
+  "description": "An AI-powered platform to analyze school evaluation reports (PDF), generate SWOT analysis, improvement plans, and operational plans with official printing templates.",
+  "requestFramePermissions": []
+}
